@@ -2,7 +2,7 @@
 * [Contributing](https://github.com/EMACC99/mangadex/wiki/Contributing)
 
 ## SetUp
-* [Installing]()
+* [Installing](https://github.com/EMACC99/mangadex/wiki/Installing)
 
 ## Examples
 * ### Public Calls
