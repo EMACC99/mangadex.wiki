@@ -1,3 +1,4 @@
+## Home
 * [Home](https://github.com/EMACC99/mangadex/wiki)
 * [Contributing](https://github.com/EMACC99/mangadex/wiki/Contributing)
 
