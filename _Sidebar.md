@@ -4,7 +4,7 @@
 ## SetUp
 * [Installing](https://github.com/EMACC99/mangadex/wiki/Installing)
 
-## Examples
+## Methods
 * ### Public Calls
     * Manga 
         * Search manga
@@ -59,3 +59,5 @@
         * Add manga to custom list
         * Remove manga from custom list
         * Get custom list manga feed
+
+## Examples
