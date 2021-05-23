@@ -9,7 +9,7 @@
 * ### Public Calls
     * Manga 
         * [Search manga](https://github.com/EMACC99/mangadex/wiki/Search-Manga)
-        * [Getting the latest manga]()
+        * [Getting the latest manga](https://github.com/EMACC99/mangadex/wiki/Getting-the-Latest-Manga)
         * [Getting manga by it's id]()
         * [Random manga]()
         * [Manga Feed]()
