@@ -1,4 +1,4 @@
-* [home](https://github.com/EMACC99/mangadex/wiki)
+* [Home](https://github.com/EMACC99/mangadex/wiki)
 * [Contributing](https://github.com/EMACC99/mangadex/wiki/Contributing)
 
 ## SetUp
